@@ -1,0 +1,29 @@
+# CMake and compiler output
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local environment and editor files
+.env
+.env.*
+.vscode/
+.idea/
+Desktop.ini
+Thumbs.db
